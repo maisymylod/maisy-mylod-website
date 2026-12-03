@@ -252,7 +252,7 @@ body { background: var(--paper); color: var(--ink); }
     display: flex;
     align-items: flex-start;
     gap: clamp(1rem, 3vw, 2rem);
-    margin-bottom: 1.6rem;
+    margin-bottom: 2.4rem;
 }
 .act-num {
     font-family: var(--font-mono);
@@ -260,27 +260,12 @@ body { background: var(--paper); color: var(--ink); }
     color: var(--accent);
     padding-top: 0.55rem;
 }
-.act-label {
-    margin: 0 0 0.4rem;
-    font-family: var(--font-mono);
-    font-size: 0.78rem;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--ink-muted);
-}
 .act-title {
     margin: 0;
     font-size: clamp(2.2rem, 5.4vw, 4.2rem);
     font-weight: 750;
     line-height: 1;
     letter-spacing: -0.03em;
-}
-.act-intro {
-    max-width: 62ch;
-    margin: 0 0 3rem;
-    font-size: 1.08rem;
-    line-height: 1.65;
-    color: var(--ink-soft);
 }
 .act-more { margin: 1.4rem 0 0; }
 
@@ -424,6 +409,11 @@ body { background: var(--paper); color: var(--ink); }
     line-height: 1.05;
 }
 .tile p { margin: 0; color: var(--ink-muted); line-height: 1.6; }
+.tile .tile-fact {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+}
 
 .tile-standup {
     grid-column: span 7;
@@ -571,15 +561,7 @@ body { background: var(--paper); color: var(--ink); }
 /* ───────────── Contact ───────────── */
 
 .act-contact { text-align: left; }
-.contact-title {
-    margin: 0.6rem 0 1.2rem;
-    font-size: clamp(2.6rem, 7vw, 5.6rem);
-    font-weight: 800;
-    line-height: 0.98;
-    letter-spacing: -0.04em;
-}
-.contact-title span { color: var(--accent); }
-.contact-note { margin: 0 0 2.4rem; color: var(--ink-muted); font-size: 1.05rem; }
+.act-contact .act-head { margin-bottom: 2rem; }
 .contact-links {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
