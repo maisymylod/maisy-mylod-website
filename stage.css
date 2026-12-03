@@ -427,7 +427,7 @@ body { background: var(--paper); color: var(--ink); }
     inset: 0;
     width: 100%; height: 100%;
     object-fit: cover;
-    object-position: 50% 42%;
+    object-position: 55% 58%;
 }
 .tile-standup .tile-body { align-self: end; }
 
@@ -459,6 +459,7 @@ body { background: var(--paper); color: var(--ink); }
     font-size: 0.72rem;
     color: var(--ink-faint);
     text-align: right;
+    white-space: nowrap;
 }
 
 .tile-band {
