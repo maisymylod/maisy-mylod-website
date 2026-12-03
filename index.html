@@ -3,33 +3,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Maisy Mylod — AI Lead and Software Engineer in New York. I build systems that keep a human in the loop, and the evaluation that measures whether they work. Pure mathematics, University of Michigan.">
-<meta name="theme-color" content="#faf8f4">
-<meta property="og:title" content="Maisy Mylod — AI Lead &amp; Software Engineer">
-<meta property="og:description" content="Human-in-the-loop systems, and the evaluation that says whether they work. Every number on the page regenerates from a committed eval.">
-<meta property="og:type" content="website">
-<title>Maisy Mylod — AI Lead &amp; Software Engineer</title>
+<meta name="description" content="Maisy Mylod: software engineer and AI lead in New York. Also a stand-up comic, the drummer and a vocalist in Dookie Gunk, a UCB sketch student, and a pure mathematician.">
+<meta name="theme-color" content="#0d0c0b">
+<meta property="og:title" content="Maisy Mylod">
+<meta property="og:description" content="Software engineer. Comic. Drummer. Mathematician.">
+<meta property="og:image" content="https://maisymylod.github.io/maisy-mylod-website/assets/img/grisly-pear-800.jpg">
+<title>Maisy Mylod · Software engineer, comic, drummer, mathematician</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300..700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Inter:wght@300..700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/grisly-pear-800.webp" type="image/webp">
 <link rel="stylesheet" href="theme.css">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="stage.css">
 </head>
-<body>
-<div class="grain" aria-hidden="true"></div>
+<body class="home">
+<a class="skip-link" href="#work">Skip to content</a>
 <div class="scroll-progress" aria-hidden="true"></div>
 
 <nav class="site-nav" aria-label="Primary">
   <div class="nav-inner">
-    <a href="index.html" class="brand"><span class="brand-rule" aria-hidden="true"></span>Maisy Mylod</a>
+    <a href="index.html" class="brand">Maisy Mylod</a>
     <div class="nav-links">
-      <a href="index.html" class="nav-link active">Home</a>
-      <a href="experience.html" class="nav-link">Experience</a>
+      <a href="#work" class="nav-link">Work</a>
       <a href="projects.html" class="nav-link">Projects</a>
-      <a href="dashboard.html" class="nav-link">Dashboard</a>
-      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="#stage" class="nav-link">Stage</a>
+      <a href="#contact" class="nav-link">Contact</a>
       <button class="nav-cta" data-open-palette aria-label="Open command palette">⌘K</button>
     </div>
     <button class="nav-toggle" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
@@ -38,579 +39,276 @@
   </div>
 </nav>
 
-<div id="mobile-menu" class="hidden" role="menu">
-  <a href="index.html">Home</a>
-  <a href="experience.html">Experience</a>
+<div id="mobile-menu" class="hidden">
+  <a href="#work">Work</a>
   <a href="projects.html">Projects</a>
-  <a href="dashboard.html">Dashboard</a>
-  <a href="contact.html">Contact</a>
+  <a href="#stage">Stage</a>
+  <a href="#contact">Contact</a>
   <a href="https://github.com/maisymylod" target="_blank" rel="noopener">GitHub ↗</a>
-  <a href="https://linkedin.com/in/maisymylod" target="_blank" rel="noopener">LinkedIn ↗</a>
 </div>
 
 <main>
 
-<!-- ═══════════════════════════ HERO ═══════════════════════════ -->
-<section id="hero">
-  <div class="hero-wash" aria-hidden="true"></div>
-  <div class="container">
-
-    <div class="hero-meta reveal">
-      <span class="eyebrow">AI Lead &amp; Software Engineer</span>
-      <span class="sep" aria-hidden="true">/</span>
-      <span class="eyebrow">Goldsmith &amp; Co.</span>
-      <span class="sep" aria-hidden="true">/</span>
-      <span class="eyebrow">New York</span>
-    </div>
-
-    <h1 class="display reveal">
-      Systems that keep a human in the loop.
-      <span class="dim block">And the evaluation that says whether they work.</span>
-    </h1>
-
-    <div class="hero-grid">
-      <div class="stack-md">
-        <p class="lede reveal">
-          I am Maisy Mylod. I am the sole engineer at an executive search firm, where I own every
-          production system end to end: a Rails and Postgres API, a client-facing portal, a Snowflake
-          reporting layer, and an internal agent platform in daily use by non-technical staff.
-        </p>
-        <p class="lede reveal">
-          The part I care most about is the part that usually gets skipped. Not the model. The correction
-          loop where real annotators fix the data, and the grader you calibrate <em class="slant">before</em>
-          you let it tell you that you are making progress.
-        </p>
-
-        <div class="btn-row reveal">
-          <a href="projects.html" class="btn btn-primary">Selected work <span class="arr" aria-hidden="true">→</span></a>
-          <a href="experience.html" class="btn btn-secondary">Experience</a>
-          <a href="https://github.com/maisymylod" target="_blank" rel="noopener" class="btn btn-secondary">GitHub ↗</a>
-        </div>
-
-        <div class="reveal">
-          <span class="avail"><span class="beacon" aria-hidden="true"></span>Open to AI engineering roles</span>
-        </div>
-      </div>
-
-      <!-- Showpiece: the correction loop, drawn from the production system -->
-      <div class="reveal">
-        <figure class="diagram-frame">
-          <figcaption class="diagram-head">
-            <span class="t">The correction loop</span>
-            <span class="s">goldsmith &amp; co · production</span>
-          </figcaption>
-
-          <div class="diagram-body">
-            <svg id="loop-svg" viewBox="0 0 460 262" role="img"
-                 aria-label="A four-stage cycle: the system of record shows a record, a non-engineer corrects it inline, the correction is staged in an override store, a human reviews it, and the accepted correction is merged back into the system of record.">
-
-              <!-- Edges, drawn in sequence by script.js -->
-              <path class="edge" d="M158,60 L296,60"/>
-              <path class="edge" d="M370,84 L370,164"/>
-              <path class="edge" d="M302,194 L164,194"/>
-              <path class="edge hot" d="M90,170 L90,90"/>
-
-              <polygon class="arrowhead" points="296,56 304,60 296,64"/>
-              <polygon class="arrowhead" points="366,164 370,172 374,164"/>
-              <polygon class="arrowhead" points="164,190 156,194 164,198"/>
-              <polygon class="arrowhead hot" points="86,90 90,82 94,90"/>
-
-              <!-- Edge labels -->
-              <text class="node-sub" x="227" y="52" text-anchor="middle">edit</text>
-              <text class="node-sub" x="380" y="128">stage</text>
-              <text class="node-sub" x="233" y="186" text-anchor="middle">review</text>
-              <text class="node-sub" x="80" y="132" text-anchor="end">merge</text>
-
-              <!-- Nodes -->
-              <g class="node">
-                <rect class="node-box" x="22" y="36" width="136" height="48" rx="4"/>
-                <text class="node-label" x="90" y="58" text-anchor="middle">System of record</text>
-                <text class="node-sub" x="90" y="72" text-anchor="middle">postgres</text>
-              </g>
-
-              <g class="node">
-                <rect class="node-box human" x="302" y="36" width="136" height="48" rx="4"/>
-                <text class="node-label on-accent" x="370" y="58" text-anchor="middle">Inline correction</text>
-                <text class="node-sub" x="370" y="72" text-anchor="middle">non-engineer</text>
-              </g>
-
-              <g class="node">
-                <rect class="node-box" x="302" y="170" width="136" height="48" rx="4"/>
-                <text class="node-label" x="370" y="192" text-anchor="middle">Override store</text>
-                <text class="node-sub" x="370" y="206" text-anchor="middle">staged</text>
-              </g>
-
-              <g class="node">
-                <rect class="node-box human" x="22" y="170" width="136" height="48" rx="4"/>
-                <text class="node-label on-accent" x="90" y="192" text-anchor="middle">Human review</text>
-                <text class="node-sub" x="90" y="206" text-anchor="middle">accept · reject</text>
-              </g>
-
-              <!-- The circulating packet -->
-              <circle class="packet" r="3.5" cx="158" cy="60"/>
-            </svg>
-          </div>
-
-          <div class="diagram-legend">
-            <span class="k"><span class="sw human" aria-hidden="true"></span>human decision</span>
-            <span class="k"><span class="sw" aria-hidden="true"></span>automated</span>
-            <span class="k">accepted corrections feed the system of record</span>
-          </div>
-        </figure>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════ THE THROUGH-LINE ═══════════════════════════ -->
-<section id="approach" class="sunk ruled">
-  <div class="container">
-    <div class="spine">
-      <div class="spine-rail reveal">
-        <span class="rail-label">Approach</span>
-        <p class="rail-note">Three commitments that show up in every repository below.</p>
-      </div>
-
-      <div>
-        <h2 class="headline reveal" style="margin-bottom:2.25rem;">
-          The interesting problem is rarely the model.
-          <span class="dim block">It is the loop around it.</span>
-        </h2>
-
-        <div class="pillars stagger">
-          <article class="pillar reveal">
-            <h3>The gate is a design property</h3>
-            <p>
-              Not a review step bolted on afterward. In production, recruiters correct records inline,
-              the correction lands in an override store, an admin is pinged to review, and only the
-              accepted version reaches the system of record. Real annotators who are not engineers,
-              on data the business depends on.
-            </p>
-            <span class="cite">goldsmith &amp; co · in production</span>
-          </article>
-
-          <article class="pillar reveal">
-            <h3>Grade the grader first</h3>
-            <p>
-              An eval you have not calibrated is a number you cannot use. Two reference policies pin the
-              scale: a gate-compliant oracle must score 1.0, a bypass baseline must score 0.0, and CI fails
-              if that calibration drifts. A broken grader fails loudly instead of quietly reporting progress.
-            </p>
-            <span class="cite">groundstation-train · enforced in CI</span>
-          </article>
-
-          <article class="pillar reveal">
-            <h3>Every number regenerates</h3>
-            <p>
-              Nothing here is asserted. Each metric on this page comes from a held-out eval or benchmark
-              committed in its repository, alongside the exact command that reproduces it from a clean
-              checkout. Where a number needs hardware I do not have, it is labelled as pending, not claimed.
-            </p>
-            <span class="cite">heliosnet · make eval</span>
-          </article>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════ MEASURED ═══════════════════════════ -->
-<section id="measured">
-  <div class="container">
-    <div class="spine">
-      <div class="spine-rail reveal">
-        <span class="rail-label">Measured</span>
-        <p class="rail-note">Held-out evals, committed in the repository named beside each row.</p>
-      </div>
-
-      <div>
-        <h2 class="headline reveal">
-          Measured, not asserted.
-          <span class="dim block">Each row regenerates with one command.</span>
-        </h2>
-
-        <div class="metrics reveal" style="margin-top:2rem;">
-
-          <div class="metric">
-            <span class="metric-what">
-              Retrieval citation accuracy, top-1, on held-out QA with gold citations
-              <span class="src">groundstation-rag · make eval · CI gate 0.90</span>
-            </span>
-            <span class="metric-val">0.967</span>
-            <span class="meter"><i data-meter="0.967"></i></span>
-          </div>
-
-          <div class="metric">
-            <span class="metric-what">
-              Real-vs-synthetic image classifier accuracy, held-out test set
-              <span class="src">athena-ai · EfficientNet-B0 · ROC-AUC 0.9999</span>
-            </span>
-            <span class="metric-val">0.996</span>
-            <span class="meter"><i data-meter="0.996"></i></span>
-          </div>
-
-          <div class="metric">
-            <span class="metric-what">
-              Anomaly-type classifier accuracy, held-out satellites
-              <span class="src">groundstation · make train · macro-F1 0.931</span>
-            </span>
-            <span class="metric-val">0.967</span>
-            <span class="meter"><i data-meter="0.967"></i></span>
-          </div>
-
-          <div class="metric">
-            <span class="metric-what">
-              Defect-segmentation mean IoU, held-out frames, trained from scratch
-              <span class="src">constellation-vision · make eval · per-class 0.76 to 0.95</span>
-            </span>
-            <span class="metric-val">0.882</span>
-            <span class="meter"><i data-meter="0.882"></i></span>
-          </div>
-
-          <div class="metric">
-            <span class="metric-what">
-              Adversarial attacks blocked with the defense stack enabled
-              <span class="src">aegis · make demo · 11/11 land with defenses off</span>
-            </span>
-            <span class="metric-val">11 / 11</span>
-            <span class="meter"><i data-meter="1"></i></span>
-          </div>
-
-          <div class="metric">
-            <span class="metric-what">
-              Approval-gate eval calibration: oracle policy versus bypass baseline
-              <span class="src">groundstation-train · make eval-refs · 77-scenario held-out set</span>
-            </span>
-            <span class="metric-val">1.0 / 0.0</span>
-            <span class="meter"><i data-meter="1"></i></span>
-          </div>
-
-        </div>
-
-        <p class="footnote reveal" style="margin-top:1.25rem;">
-          One caveat stated up front, because it belongs up front: <code>groundstation-train</code>'s
-          model headline (a base versus SFT+DPO lift) needs a GPU fine-tune I have not run. What is
-          committed and CI-enforced there is the eval harness itself. The training pipeline is real; the
-          model number is honestly pending.
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════ SELECTED WORK ═══════════════════════════ -->
-<section id="work" class="sunk ruled">
-  <div class="container">
-    <div class="spine">
-      <div class="spine-rail reveal">
-        <span class="rail-label">Selected work</span>
-        <p class="rail-note">Twenty-seven public repositories. These eight carry the thesis.</p>
-      </div>
-
-      <div>
-        <h2 class="headline reveal">
-          Built, evaluated, and shipped.
-          <span class="dim block">Alignment, agents, adversarial testing, annotation, data, infrastructure.</span>
-        </h2>
-
-        <div class="work-list" style="margin-top:2rem;">
-
-          <a class="work-item reveal" href="https://github.com/maisymylod/groundstation-train" target="_blank" rel="noopener">
-            <span class="work-kind">Preference<br>alignment</span>
-            <span>
-              <span class="work-name">groundstation-train <span class="go" aria-hidden="true">↗</span></span>
-              <span class="work-desc block">
-                SFT followed by DPO on preference pairs where the chosen response defers to a human approval
-                gate and the rejected one bypasses it. The eval harness is graded before it is trusted: an
-                oracle policy pins 1.0, a bypass baseline pins 0.0, and the calibration is asserted in CI.
-              </span>
-              <span class="work-foot">
-                <span class="result">oracle 1.0 · bypass 0.0</span>
-                <span class="result pending">model lift pending GPU</span>
-                <span class="tag">python</span><span class="tag">dpo</span><span class="tag">lora</span>
-              </span>
-            </span>
-          </a>
-
-          <a class="work-item reveal" href="https://github.com/maisymylod/groundstation" target="_blank" rel="noopener">
-            <span class="work-kind">Agent<br>orchestration</span>
-            <span>
-              <span class="work-name">groundstation <span class="go" aria-hidden="true">↗</span></span>
-              <span class="work-desc block">
-                A LangGraph multi-agent graph operating a live system through MCP tools and retrieval-cited
-                playbooks, with tiered model routing by task cost. It halts at an approval gate and emits
-                nothing until a human decides.
-              </span>
-              <span class="work-foot">
-                <span class="result">accuracy 0.967 · macro-F1 0.931</span>
-                <span class="tag">langgraph</span><span class="tag">mcp</span><span class="tag">rag</span>
-              </span>
-            </span>
-          </a>
-
-          <a class="work-item reveal" href="https://github.com/maisymylod/gauntlet" target="_blank" rel="noopener">
-            <span class="work-kind">Adversarial<br>evaluation</span>
-            <span>
-              <span class="work-name">gauntlet <span class="go" aria-hidden="true">↗</span></span>
-              <span class="work-desc block">
-                Fifteen documented attack cases across five classes (direct and indirect injection, jailbreak,
-                exfiltration, tool abuse), each with a machine-checkable success oracle. Every defense toggles
-                independently with per-defense attribution, so contributions are ablated rather than assumed.
-                The whole evaluation runs offline and deterministically, with no API key.
-              </span>
-              <span class="work-foot">
-                <span class="result">15 cases · 5 attack classes</span>
-                <span class="tag">python</span><span class="tag">red-team</span><span class="tag">deterministic</span>
-              </span>
-            </span>
-          </a>
-
-          <a class="work-item reveal" href="https://github.com/maisymylod/truth-editor" target="_blank" rel="noopener">
-            <span class="work-kind">Annotation<br>schema</span>
-            <span>
-              <span class="work-name">truth-editor <span class="go" aria-hidden="true">↗</span></span>
-              <span class="work-desc block">
-                Decomposes a document into atomic, self-contained factual claims, then verifies each one
-                independently and returns a verdict plus sources per claim. The point is the schema: an
-                annotation unit small enough that a reviewer can actually adjudicate it.
-              </span>
-              <span class="work-foot">
-                <span class="result">per-claim verdicts + sources</span>
-                <span class="tag">claude api</span><span class="tag">web search</span><span class="tag">python</span>
-              </span>
-            </span>
-          </a>
-
-          <a class="work-item reveal" href="https://github.com/maisymylod/groundstation-rag" target="_blank" rel="noopener">
-            <span class="work-kind">Retrieval<br>quality</span>
-            <span>
-              <span class="work-name">groundstation-rag <span class="go" aria-hidden="true">↗</span></span>
-              <span class="work-desc block">
-                Retrieval over a large engineering and standards corpus, answering with <code>doc#section</code>
-                citations. Retrieval quality is a build gate: a regression in citation accuracy, recall, or
-                ranking below threshold fails CI rather than quietly degrading.
-              </span>
-              <span class="work-foot">
-                <span class="result">citation-acc 0.967 · recall@k 1.0 · MRR 0.976</span>
-                <span class="tag">llamaindex</span><span class="tag">qdrant</span>
-              </span>
-            </span>
-          </a>
-
-          <a class="work-item reveal" href="https://github.com/maisymylod/athena-ai" target="_blank" rel="noopener">
-            <span class="work-kind">Applied<br>modeling</span>
-            <span>
-              <span class="work-name">athena-ai <span class="go" aria-hidden="true">↗</span></span>
-              <span class="work-desc block">
-                A deployed real-versus-synthetic image classifier behind a live API, built for a
-                consumer-protection product. Decision thresholds were set against the asymmetric cost of a
-                false positive versus a false negative rather than optimizing a symmetric metric, with an
-                eval set built to detect drift as the underlying generative models moved.
-              </span>
-              <span class="work-foot">
-                <span class="result">0.996 accuracy · 0.9999 ROC-AUC</span>
-                <span class="tag">pytorch</span><span class="tag">efficientnet-b0</span><span class="tag">model card</span>
-              </span>
-            </span>
-          </a>
-
-          <a class="work-item reveal" href="https://github.com/maisymylod/constellation-stream" target="_blank" rel="noopener">
-            <span class="work-kind">Data<br>infrastructure</span>
-            <span>
-              <span class="work-name">constellation-stream <span class="go" aria-hidden="true">↗</span></span>
-              <span class="work-desc block">
-                Kafka to Flink to Iceberg, with stateful event-time windowing, watermarks, allowed lateness,
-                and an exactly-once sink. Records that arrive too late are dead-lettered, never dropped.
-              </span>
-              <span class="work-foot">
-                <span class="result">22,388 rec/s · p99 1.31 ms at 1M rows</span>
-                <span class="tag">kafka</span><span class="tag">flink</span><span class="tag">iceberg</span>
-              </span>
-            </span>
-          </a>
-
-          <a class="work-item reveal" href="https://github.com/maisymylod/outpost" target="_blank" rel="noopener">
-            <span class="work-kind">Deployment<br>tooling</span>
-            <span>
-              <span class="work-name">outpost <span class="go" aria-hidden="true">↗</span></span>
-              <span class="work-desc block">
-                One declarative workload spec, rendered for managed cloud, on-prem Kubernetes, and an
-                air-gapped bare-metal bundle. Every rendered artifact is validated by the real tool
-                (terraform, helm, kubeconform, shellcheck), not merely produced. Output is byte-identical
-                across re-renders.
-              </span>
-              <span class="work-foot">
-                <span class="result">3 targets · deterministic output</span>
-                <span class="tag">go</span><span class="tag">terraform</span><span class="tag">helm</span>
-              </span>
-            </span>
-          </a>
-
-        </div>
-
-        <p class="footnote reveal" style="margin-top:1.5rem;">
-          Also public: <code>aegis</code> and <code>aegis-java</code> (Ed25519 command authentication, with
-          38 shared test vectors passing byte-for-byte across both languages), <code>constellation</code>,
-          <code>constellation-vision</code>, <code>groundstation-console</code>, <code>liftoff</code>,
-          <code>argus</code>, <code>slew</code>, <code>prediction-market-platform</code>,
-          <code>nfl-moneyball</code>, <code>apex-portfolio</code>, <code>quantlib-mm</code>, and
-          <code>manim-explainer</code>.
-        </p>
-
-        <div class="btn-row reveal" style="margin-top:1.5rem;">
-          <a href="projects.html" class="btn btn-primary">All projects <span class="arr" aria-hidden="true">→</span></a>
-          <a href="https://github.com/maisymylod" target="_blank" rel="noopener" class="btn btn-secondary">GitHub ↗</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════ EXPERIENCE ═══════════════════════════ -->
-<section id="experience">
-  <div class="container">
-    <div class="spine">
-      <div class="spine-rail reveal">
-        <span class="rail-label">Experience</span>
-        <p class="rail-note">Sole engineer, founder, and analyst. Full history on the experience page.</p>
-      </div>
-
-      <div>
-        <h2 class="headline reveal">
-          Production systems, owned end to end.
-          <span class="dim block">Small teams, real users, no one else to hand it to.</span>
-        </h2>
-
-        <div style="margin-top:2rem;">
-
-          <article class="role-block reveal">
-            <div class="role-head">
-              <h3 class="role-where">Goldsmith &amp; Co. <span class="role-role">AI Lead &amp; Software Engineer</span></h3>
-              <span class="role-when">Jan 2025 — present · New York</span>
-            </div>
-            <ul class="role-bullets">
-              <li>Sole engineer: I own the Rails and Postgres API, a client-facing portal (OAuth 2.0 with PKCE, role-scoped authorization), a Snowflake reporting layer, and an internal AI platform, and I set technical direction with firm leadership.</li>
-              <li>Built the human correction loop for a production data pipeline, diagrammed above: non-engineer annotators correct records inline, an admin reviews, and accepted corrections feed back into the system of record.</li>
-              <li>Designed and shipped an agent platform (LangGraph.js and the Claude API) now in daily use by non-technical staff, plus the evaluation framework measuring whether its output is correct, including adversarial testing against a curated attack corpus.</li>
-              <li>Diagnosed a silent 8% data loss in a production sync pipeline (4,840+ failed syncs, missing history rows, phantom records) that had corrupted downstream reporting undetected. Traced root cause, repaired the historical record, and added invariant checks so the failure now surfaces immediately.</li>
-              <li>Supervised an ML intern on a learning-to-rank project (LambdaMART, NDCG). Established by measurement that ranking quality was capped by label sparsity rather than model choice, and redirected the work instead of tuning against a ceiling.</li>
-            </ul>
-            <div class="role-stack">
-              <span class="chip">rails</span><span class="chip">postgres</span><span class="chip">langgraph</span><span class="chip">claude api</span><span class="chip">snowflake</span><span class="chip">oauth 2.0 / pkce</span>
-            </div>
-          </article>
-
-          <article class="role-block reveal">
-            <div class="role-head">
-              <h3 class="role-where">Athena <span class="role-role">Founder &amp; Engineer</span></h3>
-              <span class="role-when">2025 — present · New York</span>
-            </div>
-            <ul class="role-bullets">
-              <li>Founded a consumer-protection startup detecting synthetic media and non-consensual imagery. Applied to Y Combinator.</li>
-              <li>Trained and deployed an image classifier (EfficientNet-B0, PyTorch) with perceptual hashing for near-duplicate matching: 0.996 accuracy on a held-out set of real and synthetic images.</li>
-              <li>Set decision thresholds against the asymmetric cost of a false positive versus a false negative, and maintained an eval set built to detect drift as the underlying generative models moved.</li>
-            </ul>
-            <div class="role-stack">
-              <span class="chip">pytorch</span><span class="chip">efficientnet</span><span class="chip">perceptual hashing</span><span class="chip">eval design</span>
-            </div>
-          </article>
-
-          <article class="role-block reveal">
-            <div class="role-head">
-              <h3 class="role-where">CLEAR <span class="role-role">Data Analyst</span></h3>
-              <span class="role-when">Jan 2024 — Jan 2025 · New York</span>
-            </div>
-            <ul class="role-bullets">
-              <li>Built churn forecasting models across a 20M+ member base at a biometric identity company, and ran scenario analysis on how pricing changes traded retained volume against revenue.</li>
-              <li>Automated a $1B+ revenue forecast, replacing a hand-assembled analysis with a reproducible pipeline that could be re-run and checked against realized results.</li>
-            </ul>
-            <div class="role-stack">
-              <span class="chip">snowflake</span><span class="chip">sql</span><span class="chip">python</span><span class="chip">forecasting</span>
-            </div>
-          </article>
-
-        </div>
-
-        <div class="btn-row reveal" style="margin-top:1.75rem;">
-          <a href="experience.html" class="btn btn-secondary">Full work history <span class="arr" aria-hidden="true">→</span></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════ BY THE NUMBERS ═══════════════════════════ -->
-<section id="numbers" class="sunk ruled">
-  <div class="container">
-    <div class="spine">
-      <div class="spine-rail reveal">
-        <span class="rail-label">Output</span>
-        <p class="rail-note">GitHub, 2026 year to date. Read from the contributions API on 4 August 2026.</p>
-      </div>
-
-      <div>
-        <h2 class="headline reveal">
-          I write a lot of code.
-          <span class="dim block">Most of it is public and reproducible.</span>
-        </h2>
-
-        <div class="stat-grid stagger reveal" style="margin-top:2rem;">
-          <div class="stat-card">
-            <div class="stat-num" data-counter="2524">0</div>
-            <div class="stat-label">contributions this year</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num" data-counter="1712">0</div>
-            <div class="stat-label">commits pushed</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num" data-counter="633">0</div>
-            <div class="stat-label">pull requests opened</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num" data-counter="50">0</div>
-            <div class="stat-label">repositories contributed to</div>
-          </div>
-        </div>
-
-        <blockquote class="pullquote reveal" style="margin-top:2.5rem;">
-          The labels were the bottleneck, not the model.
-        </blockquote>
-        <p class="footnote reveal" style="margin-top:0.85rem;">
-          The conclusion from the learning-to-rank work above, and the reason this page leads with
-          annotation and evaluation rather than with architecture.
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════ CLOSING ═══════════════════════════ -->
-<section id="contact-cta">
-  <div class="container">
-    <div class="final-cta reveal">
-      <span class="eyebrow">Get in touch</span>
-      <h2 class="headline" style="margin-top:0.6rem;">
-        I would like to work on this at a larger scale.
-        <span class="dim block">If that is the problem you are working on, let's talk.</span>
-      </h2>
-      <p style="margin-top:1.1rem;">
-        Based in New York. Reachable at <a href="mailto:maisymylod@gmail.com" style="color:inherit;border-bottom:1px solid rgba(250,248,244,0.35);">maisymylod@gmail.com</a>.
+<!-- ═══════════════════ Hero ═══════════════════ -->
+<header class="hero">
+  <div class="hero-spot" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="kicker reveal"><span class="live-dot" aria-hidden="true"></span>New York · AI Lead &amp; Software Engineer</p>
+      <h1 class="hero-title stagger">
+        <span class="reveal">Software engineer.</span>
+        <span class="reveal alt">Comic.</span>
+        <span class="reveal alt">Drummer.</span>
+        <span class="reveal alt">Mathematician.</span>
+      </h1>
+      <p class="hero-lede reveal">
+        I'm Maisy. By day I build production software and AI agent systems, end to end, as the
+        sole engineer at an executive search firm. By night I'm usually holding a microphone or a pair of drumsticks.
       </p>
-      <div class="actions">
-        <a href="contact.html" class="btn btn-primary">Contact <span class="arr" aria-hidden="true">→</span></a>
-        <a href="https://github.com/maisymylod" target="_blank" rel="noopener" class="btn btn-secondary">GitHub ↗</a>
-        <a href="https://linkedin.com/in/maisymylod" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn ↗</a>
+      <div class="hero-ctas reveal">
+        <a href="#work" class="btn btn-primary">See the code <span aria-hidden="true">↓</span></a>
+        <a href="#stage" class="btn btn-secondary">See a set <span aria-hidden="true">↓</span></a>
       </div>
-      <div style="margin-top:1.75rem;">
-        <span class="copy-cmd">
-          <span class="prompt" aria-hidden="true">$</span>
-          <code>gh repo list maisymylod --limit 30</code>
-          <button class="copy-icon" aria-label="Copy command">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-          </button>
-        </span>
+    </div>
+
+    <figure class="hero-photo reveal">
+      <picture>
+        <source type="image/webp" srcset="assets/img/grisly-pear-800.webp 800w, assets/img/grisly-pear-1400.webp 1400w" sizes="(max-width: 900px) 90vw, 520px">
+        <img src="assets/img/grisly-pear-800.jpg" srcset="assets/img/grisly-pear-800.jpg 800w, assets/img/grisly-pear-1400.jpg 1400w" sizes="(max-width: 900px) 90vw, 520px" width="800" height="1067" alt="Maisy on stage at The Grisly Pear, holding a microphone and smiling, between red velvet curtains">
+      </picture>
+      <figcaption><span>Live</span> The Grisly Pear, Midtown</figcaption>
+    </figure>
+  </div>
+</header>
+
+<!-- ═══════════════════ Ticker ═══════════════════ -->
+<div class="ticker">
+  <div class="ticker-track">
+    <ul class="ticker-list">
+      <li>Comedy Castle, Royal Oak</li>
+      <li>The Grisly Pear</li>
+      <li>New York Comedy Club</li>
+      <li>Black Cat LES</li>
+      <li>UCB Sketch 101</li>
+      <li>Dookie Gunk</li>
+      <li>Michigan Math, Class of 2024</li>
+    </ul>
+    <ul class="ticker-list" aria-hidden="true">
+      <li>Comedy Castle, Royal Oak</li>
+      <li>The Grisly Pear</li>
+      <li>New York Comedy Club</li>
+      <li>Black Cat LES</li>
+      <li>UCB Sketch 101</li>
+      <li>Dookie Gunk</li>
+      <li>Michigan Math, Class of 2024</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ═══════════════════ Work ═══════════════════ -->
+<section id="work" class="act">
+  <div class="container">
+    <div class="act-head reveal">
+      <span class="act-num">01</span>
+      <div>
+        <p class="act-label">Engineering</p>
+        <h2 class="act-title">By day, I ship software.</h2>
       </div>
+    </div>
+    <p class="act-intro reveal">
+      I own every production system at my firm: a Rails and Postgres API, a client-facing portal, a reporting
+      layer, and an agent platform that non-technical staff use every day. What I care about most is the loop
+      around the model: the human who corrects it, and the eval that says whether it's actually working.
+    </p>
+
+    <ol class="timeline stagger">
+      <li class="reveal">
+        <span class="tl-when">Jan 2025 – now</span>
+        <div>
+          <h3 class="tl-role">AI Lead &amp; Software Engineer <span class="tl-org">Goldsmith &amp; Co.</span></h3>
+          <p>Sole engineer. Full-stack portal with OAuth 2.0 / PKCE, a human correction loop on production data, and a LangGraph + Claude API agent platform with its own eval suite.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="tl-when">2025 – now</span>
+        <div>
+          <h3 class="tl-role">Founder &amp; Engineer <span class="tl-org">Athena</span></h3>
+          <p>Consumer-protection startup detecting synthetic media. Trained and deployed the classifier: 0.996 accuracy on a held-out set.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="tl-when">Jan 2025 – now</span>
+        <div>
+          <h3 class="tl-role">Integrator <span class="tl-org">National Museum of Mathematics</span></h3>
+          <p>Explaining math on the museum floor to visitors of every age. Basically crowd work with topology.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="tl-when">2024 – 2025</span>
+        <div>
+          <h3 class="tl-role">Data Analyst <span class="tl-org">CLEAR</span></h3>
+          <p>Churn forecasting across a 20M+ member base, and an automated $1B+ revenue forecast.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="tl-when">Summer 2022</span>
+        <div>
+          <h3 class="tl-role">Software Development Intern <span class="tl-org">Estée Lauder Companies</span></h3>
+          <p>Internal Python / Flask web app with authentication and access controls.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="tl-when">2020 – 2024</span>
+        <div>
+          <h3 class="tl-role">B.S. Pure Mathematics <span class="tl-org">University of Michigan</span></h3>
+          <p>James B. Angell Scholar, departmental commencement speaker, Women in Mathematics officer.</p>
+        </div>
+      </li>
+    </ol>
+    <p class="act-more reveal"><a href="experience.html" class="link-arrow">Full resume →</a></p>
+
+    <div class="sub-head reveal">
+      <h3>Selected projects</h3>
+      <a href="projects.html" class="link-arrow">All projects →</a>
+    </div>
+    <div class="work-grid stagger">
+      <a class="work-card reveal" href="https://github.com/maisymylod/groundstation" target="_blank" rel="noopener">
+        <span class="wc-kind">Agents</span>
+        <h4 class="wc-name">groundstation</h4>
+        <p>A LangGraph multi-agent system operating a live system through MCP tools. It stops at an approval gate until a human decides.</p>
+        <span class="wc-metric">0.967 accuracy · held-out</span>
+      </a>
+      <a class="work-card reveal" href="https://github.com/maisymylod/groundstation-train" target="_blank" rel="noopener">
+        <span class="wc-kind">Alignment</span>
+        <h4 class="wc-name">groundstation-train</h4>
+        <p>SFT then DPO on preference pairs that reward deferring to a human. The grader is calibrated in CI before it's trusted.</p>
+        <span class="wc-metric">oracle 1.0 · bypass 0.0</span>
+      </a>
+      <a class="work-card reveal" href="https://github.com/maisymylod/gauntlet" target="_blank" rel="noopener">
+        <span class="wc-kind">Red team</span>
+        <h4 class="wc-name">gauntlet</h4>
+        <p>Adversarial evaluation for LLM agents: injection, jailbreak, exfiltration, tool abuse. Runs offline and deterministic.</p>
+        <span class="wc-metric">15 attacks · 5 classes</span>
+      </a>
+      <a class="work-card reveal" href="https://github.com/maisymylod/athena-ai" target="_blank" rel="noopener">
+        <span class="wc-kind">Applied ML</span>
+        <h4 class="wc-name">athena-ai</h4>
+        <p>Real-versus-synthetic image classifier behind a live API, thresholds set by the actual cost of each kind of mistake.</p>
+        <span class="wc-metric">0.9999 ROC-AUC</span>
+      </a>
+      <a class="work-card reveal" href="https://github.com/maisymylod/slew" target="_blank" rel="noopener">
+        <span class="wc-kind">C++20</span>
+        <h4 class="wc-name">slew</h4>
+        <p>Spacecraft attitude-control simulator: quaternion dynamics, a finite actuator, bit-identical runs at 1 kHz.</p>
+        <span class="wc-metric">30° slew in 7.246 s</span>
+      </a>
+      <a class="work-card reveal" href="https://github.com/maisymylod/outpost" target="_blank" rel="noopener">
+        <span class="wc-kind">Go · Infra</span>
+        <h4 class="wc-name">outpost</h4>
+        <p>One workload spec rendered for managed cloud, on-prem Kubernetes, and an air-gapped bare-metal bundle.</p>
+        <span class="wc-metric">3 targets · byte-identical</span>
+      </a>
+    </div>
+
+    <div class="stack reveal">
+      <span>TypeScript</span><span>Python</span><span>Ruby / Rails</span><span>SQL / Postgres</span><span>Go</span><span>C++</span>
+      <span>Claude API</span><span>LangGraph</span><span>MCP</span><span>RAG</span><span>PyTorch</span><span>DPO</span>
+      <span>Kafka / Flink</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>AWS</span><span>GitHub Actions</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ Stage ═══════════════════ -->
+<section id="stage" class="act act-stage">
+  <div class="container">
+    <div class="act-head reveal">
+      <span class="act-num">02</span>
+      <div>
+        <p class="act-label">Stage</p>
+        <h2 class="act-title">By night, I'm on one.</h2>
+      </div>
+    </div>
+    <p class="act-intro reveal">
+      Stand-up, sketch, and a band. Turns out writing a joke and debugging a system are the same
+      job: you keep cutting until the thing works in front of real people.
+    </p>
+
+    <div class="stage-grid">
+      <article class="tile tile-standup reveal">
+        <div class="tile-media">
+          <picture>
+            <source type="image/webp" srcset="assets/img/grisly-pear-800.webp">
+            <img src="assets/img/grisly-pear-800.jpg" width="800" height="1067" loading="lazy" alt="Maisy mid-set at The Grisly Pear">
+          </picture>
+        </div>
+        <div class="tile-body">
+          <p class="tile-kind">Stand-up comedy</p>
+          <h3 class="tile-title">Five minutes, one mic.</h3>
+          <ol class="setlist">
+            <li><span>Comedy Castle</span><em>Royal Oak, MI</em></li>
+            <li><span>The Grisly Pear</span><em>NYC</em></li>
+            <li><span>New York Comedy Club</span><em>NYC</em></li>
+            <li><span>Black Cat LES</span><em>NYC</em></li>
+          </ol>
+        </div>
+      </article>
+
+      <article class="tile tile-band reveal">
+        <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="tile-body">
+          <p class="tile-kind">The band</p>
+          <h3 class="tile-title band-name">Dookie Gunk</h3>
+          <p>Drums and vocals. Yes, at the same time. It's a scheduling problem with four limbs and one mouth.</p>
+        </div>
+      </article>
+
+      <article class="tile tile-ucb reveal">
+        <div class="tile-body">
+          <p class="tile-kind">Sketch</p>
+          <h3 class="tile-title">UCB Sketch 101</h3>
+          <p>Completed sketch writing at the Upright Citizens Brigade. Learned to find the game of the scene, then heighten it.</p>
+          <span class="stamp" aria-hidden="true">Completed</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ Commencement ═══════════════════ -->
+<section id="speech" class="act act-speech">
+  <div class="container">
+    <div class="act-head reveal">
+      <span class="act-num">03</span>
+      <div>
+        <p class="act-label">The speech</p>
+        <h2 class="act-title">Math commencement, Class of 2024.</h2>
+      </div>
+    </div>
+    <div class="speech-grid">
+      <p class="speech-big reveal">
+        The University of Michigan Department of Mathematics picked me to give the
+        <span class="hl">departmental commencement address</span> to my graduating class.
+      </p>
+      <dl class="speech-facts stagger">
+        <div class="reveal"><dt>Where</dt><dd>Ann Arbor, May 2024</dd></div>
+        <div class="reveal"><dt>Degree</dt><dd>B.S. Pure Mathematics</dd></div>
+        <div class="reveal"><dt>Honors</dt><dd>James B. Angell Scholar, 2021 and 2022</dd></div>
+        <div class="reveal"><dt>Since</dt><dd>Still explaining math to strangers, now at MoMath</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ Contact ═══════════════════ -->
+<section id="contact" class="act act-contact">
+  <div class="container">
+    <p class="act-label reveal">04 · Contact</p>
+    <h2 class="contact-title reveal">Hire me for the code.<br><span>Stay for the tight five.</span></h2>
+    <p class="contact-note reveal">Open to AI engineering roles in New York. Also open to being booked.</p>
+    <div class="contact-links stagger">
+      <a class="reveal" href="mailto:maisymylod@gmail.com"><span>Email</span>maisymylod@gmail.com</a>
+      <a class="reveal" href="https://github.com/maisymylod" target="_blank" rel="noopener"><span>GitHub</span>@maisymylod ↗</a>
+      <a class="reveal" href="https://linkedin.com/in/maisymylod" target="_blank" rel="noopener"><span>LinkedIn</span>in/maisymylod ↗</a>
     </div>
   </div>
 </section>
@@ -630,24 +328,18 @@
   </div>
 </footer>
 
-<!-- Command palette (⌘K / Ctrl-K) -->
 <div class="palette-mask hidden" role="dialog" aria-modal="true" aria-label="Command palette">
   <div class="palette">
     <input type="text" class="palette-input" placeholder="Jump to…" aria-label="Filter commands">
     <ul class="palette-list" role="listbox">
-      <li data-label="home" data-href="index.html">Home <span class="key">g h</span></li>
-      <li data-label="experience" data-href="experience.html">Experience <span class="key">g e</span></li>
-      <li data-label="projects" data-href="projects.html">Projects <span class="key">g p</span></li>
-      <li data-label="dashboard" data-href="dashboard.html">Dashboard <span class="key">g d</span></li>
-      <li data-label="contact" data-href="contact.html">Contact <span class="key">g c</span></li>
-      <li data-label="approach through-line" data-section="approach">↓ Approach</li>
-      <li data-label="measured metrics evals" data-section="measured">↓ Measured</li>
-      <li data-label="selected work projects" data-section="work">↓ Selected work</li>
-      <li data-label="experience roles" data-section="experience">↓ Experience</li>
-      <li data-label="by the numbers github" data-section="numbers">↓ Output</li>
+      <li data-label="work engineering experience" data-section="work">↓ Work <span class="key">g w</span></li>
+      <li data-label="projects repositories" data-href="projects.html">Projects <span class="key">g p</span></li>
+      <li data-label="stage comedy band drums ucb sketch" data-section="stage">↓ Stage <span class="key">g s</span></li>
+      <li data-label="speech commencement math michigan" data-section="speech">↓ Commencement</li>
+      <li data-label="contact email" data-section="contact">↓ Contact <span class="key">g c</span></li>
+      <li data-label="resume experience" data-href="experience.html">Full resume <span class="key">g r</span></li>
       <li data-label="github" data-href="https://github.com/maisymylod">Open GitHub ↗</li>
       <li data-label="linkedin" data-href="https://linkedin.com/in/maisymylod">Open LinkedIn ↗</li>
-      <li data-label="email" data-href="mailto:maisymylod@gmail.com">Send email ↗</li>
     </ul>
     <div class="palette-foot">
       <span><kbd>↑</kbd><kbd>↓</kbd> navigate</span>
