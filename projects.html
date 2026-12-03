@@ -3,16 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Projects by Maisy Mylod — preference alignment, agent orchestration, adversarial evaluation, annotation schemas, streaming data, and deployment tooling. Every headline number regenerates from a committed eval.">
-<meta name="theme-color" content="#faf8f4">
-<title>Projects — Maisy Mylod</title>
+<meta name="description" content="Projects by Maisy Mylod: preference alignment, agent orchestration, adversarial evaluation, annotation schemas, streaming data, and deployment tooling. Every headline number regenerates from a committed eval.">
+<meta name="theme-color" content="#0d0c0b">
+<title>Projects · Maisy Mylod</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300..700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Inter:wght@300..700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="theme.css">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="stage.css">
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -20,13 +21,12 @@
 
 <nav class="site-nav" aria-label="Primary">
   <div class="nav-inner">
-    <a href="index.html" class="brand"><span class="brand-rule" aria-hidden="true"></span>Maisy Mylod</a>
+    <a href="index.html" class="brand">Maisy Mylod</a>
     <div class="nav-links">
-      <a href="index.html" class="nav-link">Home</a>
-      <a href="experience.html" class="nav-link">Experience</a>
+      <a href="index.html#work" class="nav-link">Work</a>
       <a href="projects.html" class="nav-link active">Projects</a>
-      <a href="dashboard.html" class="nav-link">Dashboard</a>
-      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="index.html#stage" class="nav-link">Stage</a>
+      <a href="index.html#contact" class="nav-link">Contact</a>
       <button class="nav-cta" data-open-palette aria-label="Open command palette">⌘K</button>
     </div>
     <button class="nav-toggle" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
@@ -36,11 +36,10 @@
 </nav>
 
 <div id="mobile-menu" class="hidden" role="menu">
-  <a href="index.html">Home</a>
-  <a href="experience.html">Experience</a>
+  <a href="index.html#work">Work</a>
   <a href="projects.html">Projects</a>
-  <a href="dashboard.html">Dashboard</a>
-  <a href="contact.html">Contact</a>
+  <a href="index.html#stage">Stage</a>
+  <a href="index.html#contact">Contact</a>
   <a href="https://github.com/maisymylod" target="_blank" rel="noopener">GitHub ↗</a>
 </div>
 
@@ -463,7 +462,7 @@
         <span class="dim block">Including the parts that did not work.</span>
       </h2>
       <div class="actions">
-        <a href="contact.html" class="btn btn-primary">Contact <span class="arr" aria-hidden="true">→</span></a>
+        <a href="index.html#contact" class="btn btn-primary">Contact <span class="arr" aria-hidden="true">→</span></a>
         <a href="https://github.com/maisymylod" target="_blank" rel="noopener" class="btn btn-secondary">Browse all repositories ↗</a>
       </div>
     </div>
@@ -490,10 +489,11 @@
     <input type="text" class="palette-input" placeholder="Jump to…" aria-label="Filter commands">
     <ul class="palette-list" role="listbox">
       <li data-label="home" data-href="index.html">Home <span class="key">g h</span></li>
-      <li data-label="experience" data-href="experience.html">Experience <span class="key">g e</span></li>
+      <li data-label="work engineering" data-href="index.html#work">Work <span class="key">g w</span></li>
       <li data-label="projects" data-href="projects.html">Projects <span class="key">g p</span></li>
-      <li data-label="dashboard" data-href="dashboard.html">Dashboard <span class="key">g d</span></li>
-      <li data-label="contact" data-href="contact.html">Contact <span class="key">g c</span></li>
+      <li data-label="stage comedy band" data-href="index.html#stage">Stage <span class="key">g s</span></li>
+      <li data-label="resume experience" data-href="experience.html">Full resume <span class="key">g r</span></li>
+      <li data-label="contact email" data-href="index.html#contact">Contact <span class="key">g c</span></li>
       <li data-label="heliosnet system" data-section="heliosnet">↓ Heliosnet</li>
       <li data-label="all projects" data-section="all-projects">↓ All projects</li>
       <li data-label="github" data-href="https://github.com/maisymylod">Open GitHub ↗</li>

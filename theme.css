@@ -1,52 +1,55 @@
 /*
- * Design tokens.
+ * Design tokens. "Stage-lit dark."
  *
- * A formal, editorial system: ink on warm paper, one serif for display,
- * one quiet grotesk for text, one mono for measured values and code.
- * Colour is used sparingly and always to mean something:
- *   --accent  = the human in the loop, links, emphasis
- *   --measure = a number that came from running the code
+ * A dark room, one warm spotlight, one red curtain. The palette is pulled
+ * from a real stage photo (assets/img/grisly-pear-*): near-black walls,
+ * warm off-white light, velvet red.
+ *   --accent  = curtain red: links, emphasis, the one loud thing per view
+ *   --measure = spotlight amber: a number that came from running the code
  *
- * Convention: --foo is a hex; --foo-rgb is "R, G, B" for opacity composition.
+ * Token names are kept from the previous system so styles.css components
+ * re-skin without edits. Convention: --foo is a hex; --foo-rgb is "R, G, B".
  * Edit only this file to retune the look.
  */
 :root {
-    /* --- Page --- */
-    --paper:          #faf8f4;   /* warm off-white, the base sheet */
-    --paper-sunk:     #f2eee6;   /* recessed bands, table zebra */
-    --paper-raised:   #ffffff;   /* cards lifted off the sheet */
-    --paper-ink:      #1c1a16;   /* inverted sections (footer, final CTA) */
-    --paper-rgb:      250, 248, 244;
+    color-scheme: dark;
 
-    /* --- Foreground prominence ladder --- */
-    --ink:            #17150f;
-    --ink-rgb:        23, 21, 15;
-    --ink-soft:       #3b382f;
-    --ink-muted:      #6a6558;
-    --ink-faint:      #97917f;
+    /* --- Room --- */
+    --paper:          #0d0c0b;   /* the house, lights down */
+    --paper-sunk:     #121110;   /* recessed bands */
+    --paper-raised:   #191715;   /* cards lifted toward the light */
+    --paper-ink:      #050505;   /* deepest panel (final CTA) */
+    --paper-rgb:      13, 12, 11;
 
-    /* --- Accent: the human in the loop --- */
-    --accent:         #9c4221;   /* deep sienna */
-    --accent-rgb:     156, 66, 33;
-    --accent-deep:    #7a3319;
-    --accent-wash:    #f6ece5;
+    /* --- Foreground prominence ladder (all AA on --paper) --- */
+    --ink:            #f4efe7;
+    --ink-rgb:        244, 239, 231;
+    --ink-soft:       #d6d0c5;
+    --ink-muted:      #a7a093;
+    --ink-faint:      #8a8478;
 
-    /* --- Measured: numbers produced by running the code --- */
-    --measure:        #2f5d4f;   /* deep green */
-    --measure-rgb:    47, 93, 79;
-    --measure-wash:   #e8f0ec;
+    /* --- Accent: curtain red --- */
+    --accent:         #ff5a46;
+    --accent-rgb:     255, 90, 70;
+    --accent-deep:    #d63a28;
+    --accent-wash:    #2a1410;
+
+    /* --- Measured: spotlight amber --- */
+    --measure:        #f2b45c;
+    --measure-rgb:    242, 180, 92;
+    --measure-wash:   #261d10;
 
     /* --- Structural --- */
-    --rule:           rgba(23, 21, 15, 0.13);
-    --rule-strong:    rgba(23, 21, 15, 0.26);
-    --rule-faint:     rgba(23, 21, 15, 0.07);
+    --rule:           rgba(244, 239, 231, 0.13);
+    --rule-strong:    rgba(244, 239, 231, 0.26);
+    --rule-faint:     rgba(244, 239, 231, 0.07);
 
     /* --- Type --- */
-    --font-display:   'Newsreader', 'Iowan Old Style', 'Times New Roman', serif;
-    --font-body:      'Hanken Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --font-display:   'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif;
+    --font-body:      'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
     --font-mono:      'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
 
-    /* --- Motion: restrained, out-expo, never bouncy --- */
+    /* --- Motion --- */
     --ease-out:       cubic-bezier(0.16, 1, 0.3, 1);
     --ease-in-out:    cubic-bezier(0.45, 0, 0.15, 1);
     --dur-fast:       220ms;
@@ -54,15 +57,15 @@
     --dur-slow:       900ms;
 
     /* --- Layout --- */
-    --container:      1120px;
+    --container:      1200px;
     --container-narrow: 760px;
     --gutter:         clamp(1.25rem, 5vw, 3rem);
-    --radius:         3px;
-    --radius-lg:      5px;
+    --radius:         10px;
+    --radius-lg:      18px;
 
-    /* --- Elevation (barely there; this is paper, not glass) --- */
-    --lift:           0 1px 2px rgba(23, 21, 15, 0.04),
-                      0 8px 24px -12px rgba(23, 21, 15, 0.10);
-    --lift-hover:     0 1px 2px rgba(23, 21, 15, 0.05),
-                      0 16px 40px -16px rgba(23, 21, 15, 0.16);
+    /* --- Elevation --- */
+    --lift:           0 1px 0 rgba(255, 255, 255, 0.04) inset,
+                      0 10px 30px -14px rgba(0, 0, 0, 0.7);
+    --lift-hover:     0 1px 0 rgba(255, 255, 255, 0.06) inset,
+                      0 22px 50px -18px rgba(0, 0, 0, 0.85);
 }
